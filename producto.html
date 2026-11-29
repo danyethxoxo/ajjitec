@@ -11,9 +11,15 @@
     <link rel="stylesheet" href="styles.css?v=light-1" />
     <link rel="stylesheet" href="light-theme.css?v=light-1" />
     <link rel="stylesheet" href="public-experience.css?v=motion-1" />
+    <link rel="stylesheet" href="public-redesign.css?v=robok-1" />
   </head>
-  <body>
-    <header class="site-header"><a class="brand" href="index.html"><img src="assets/ajjitec-logo.png" alt="AJJITEC Mexicana" /></a><nav class="main-nav product-nav"><a href="catalogo.html">← Todos los productos</a><a href="index.html#contacto">Contacto</a></nav></header>
+  <body class="public-site product-page">
+    <header class="site-header">
+  <a class="brand" href="index.html" aria-label="AJJITEC inicio"><img src="assets/ajjitec-logo.png" alt="AJJITEC Mexicana" /></a>
+  <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+  <nav class="main-nav" aria-label="Navegación principal"><a href="catalogo.html">Productos</a><a href="index.html#soluciones">Especialidades</a><a href="index.html#servicios">Servicios</a><a href="nosotros.html">Nosotros</a></nav>
+  <a class="header-cta" href="index.html#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+</header>
     <main id="product-detail" class="product-detail shell" aria-live="polite"></main>
     <footer class="site-footer shell compact-footer"><div class="footer-brand"><a class="brand" href="index.html"><img src="assets/ajjitec-logo.png" alt="AJJITEC Mexicana" /></a><p>Ingeniería para procesos que avanzan.</p></div><div class="footer-details"><p>Bruselas 10, Col. Juárez<br />Cuauhtémoc, CDMX 06600</p><p><a href="mailto:ventas@ajjitec.com">ventas@ajjitec.com</a><br /><a href="tel:+525555667004">(55) 5566 7004</a></p></div></footer>
     <script src="catalog-data.js"></script>
@@ -21,6 +27,7 @@
     <script src="supabase-client.js"></script>
     <script src="catalog-source.js"></script>
     <script src="public-motion.js?v=motion-1"></script>
+    <script src="script.js"></script>
     <script src="product.js"></script>
   </body>
 </html>
