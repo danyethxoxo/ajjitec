@@ -547,3 +547,6 @@ body.public-site .header-cta:hover::before,body.public-site .header-cta:focus-vi
 body.public-site .header-cta:hover span,body.public-site .header-cta:focus-visible span{color:#fff;transform:translate(3px,-3px)}
 body.public-site .header-cta:focus-visible{outline:2px solid #447fc5;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){body.public-site .header-cta,body.public-site .header-cta::before,body.public-site .header-cta span{transition:none;transform:none}}
+/* Let the logo's white canvas blend into the translucent header. */
+body.public-site .site-header .brand{background:transparent!important}
+body.public-site .site-header .brand img{mix-blend-mode:multiply}
