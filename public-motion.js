@@ -1,10 +1,10 @@
-﻿(() => {
+(() => {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const selectors = [
     '.hero h1', '.hero-text', '.hero-companies', '.hero-actions', '.hero-carousel',
     '.robok-hero .hero-kicker', '.robok-hero h1', '.robok-hero .hero-description',
     '.robok-hero .hero-actions', '.partner-caption', '.partner-logos', '.specialty-card',
-    '.engineering-visual', '.engineering-copy', '.contact-section > *',
+    '.company-manifesto', '.company-feature', '.company-lines', '.workflow-heading', '.workflow-panel article', '.engineering-visual', '.engineering-copy', '.contact-section > *',
     '.intro-grid > *', '.section-heading > *', '.solution-card', '.service-list > div',
     '.brands .eyebrow', '.brand-row > span', '.contact-band > *',
     '.about-page-hero > *', '.about-page-overview > *', '.values-heading > *', '.value-card',
