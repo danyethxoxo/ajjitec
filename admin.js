@@ -231,8 +231,8 @@
     const setProductFormMode = () => {
       if (!productSubmit) return;
       productSubmit.innerHTML = editingProductId
-        ? 'Guardar cambios <span>↗</span>'
-        : 'Agregar producto <span>↗</span>';
+        ? 'Guardar cambios '
+        : 'Agregar producto ';
       if (cancelProductEdit) cancelProductEdit.hidden = !editingProductId;
     };
     const resetProductForm = () => {
@@ -255,8 +255,8 @@
     const setClientFormMode = () => {
       if (!clientSubmit) return;
       clientSubmit.innerHTML = editingClientId
-        ? 'Guardar cambios <span>↗</span>'
-        : 'Agregar cliente <span>↗</span>';
+        ? 'Guardar cambios '
+        : 'Agregar cliente ';
       if (cancelClientEdit) cancelClientEdit.hidden = !editingClientId;
     };
     const resetClientForm = () => {
@@ -279,8 +279,8 @@
     const setQuoteFormMode = () => {
       if (!quoteSubmit) return;
       quoteSubmit.innerHTML = editingQuoteId
-        ? 'Guardar cambios <span>↗</span>'
-        : 'Guardar cotización <span>↗</span>';
+        ? 'Guardar cambios '
+        : 'Guardar cotización ';
       if (cancelQuoteEdit) cancelQuoteEdit.hidden = !editingQuoteId;
     };
     [
@@ -297,7 +297,7 @@
       button.type = 'button';
       button.className = 'admin-export-button';
       button.dataset.exportReport = definition.report;
-      button.textContent = definition.label + ' ↗';
+      button.textContent = definition.label + '';
       wrapper.append(button);
       status.after(wrapper);
     });

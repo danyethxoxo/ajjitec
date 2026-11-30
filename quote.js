@@ -34,7 +34,7 @@
       : new Intl.DateTimeFormat('es-MX', { dateStyle: 'long' }).format(parsed);
   };
   const showError = (message) => {
-    root.innerHTML = '<section class="product-not-found"><p class="eyebrow">COTIZACIÓN / ACCESO</p><h1>' + escapeHtml(message) + '</h1><p>Inicia sesión con un usuario autorizado para consultar este folio.</p><a class="button button-primary" href="login.html">Iniciar sesión <span>↗</span></a></section>';
+    root.innerHTML = '<section class="product-not-found"><p class="eyebrow">COTIZACIÓN / ACCESO</p><h1>' + escapeHtml(message) + '</h1><p>Inicia sesión con un usuario autorizado para consultar este folio.</p><a class="button button-primary" href="login.html">Iniciar sesión </a></section>';
   };
 
   const render = (quote) => {

@@ -39,7 +39,7 @@ const render = () => {
   });
   count.textContent = `${filtered.length} ${filtered.length === 1 ? 'producto' : 'productos'}`;
   empty.hidden = filtered.length > 0;
-  grid.innerHTML = filtered.map((product) => `<article class="product-card"><a class="product-card-media" href="producto.html?slug=${encodeURIComponent(product.slug)}"><img src="${escapeHtml(product.image || 'assets/lab-reactor.png')}" alt="${escapeHtml(product.name)}" loading="lazy" /></a><div class="product-card-body"><p class="product-card-line">${escapeHtml(product.line)} / ${escapeHtml(product.category)}</p><h2><a href="producto.html?slug=${encodeURIComponent(product.slug)}">${escapeHtml(product.name)}</a></h2><p>${escapeHtml(product.description || 'Consulta la ficha técnica y aplicaciones de este equipo.')}</p><a class="product-card-link" href="producto.html?slug=${encodeURIComponent(product.slug)}">Ver producto <span>↗</span></a></div></article>`).join('');
+  grid.innerHTML = filtered.map((product) => `<article class="product-card"><a class="product-card-media" href="producto.html?slug=${encodeURIComponent(product.slug)}"><img src="${escapeHtml(product.image || 'assets/lab-reactor.png')}" alt="${escapeHtml(product.name)}" loading="lazy" /></a><div class="product-card-body"><p class="product-card-line">${escapeHtml(product.line)} / ${escapeHtml(product.category)}</p><h2><a href="producto.html?slug=${encodeURIComponent(product.slug)}">${escapeHtml(product.name)}</a></h2><p>${escapeHtml(product.description || 'Consulta la ficha técnica y aplicaciones de este equipo.')}</p><a class="product-card-link" href="producto.html?slug=${encodeURIComponent(product.slug)}">Ver producto </a></div></article>`).join('');
 };
 
 lines.addEventListener('click', (event) => {

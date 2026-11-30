@@ -573,3 +573,4 @@ body.contact-dialog-open{overflow:hidden}.contact-dialog{position:fixed;inset:0;
 .cinematic-hero .hero-kicker::before,.cinematic-hero .hero-kicker::after{display:none;content:none}
 .cinematic-hero .hero-kicker span{width:5px;height:5px;box-shadow:none;background:#75d4e4}
 @media(max-width:430px){.cinematic-hero .hero-kicker{padding:0;font-size:9px;letter-spacing:.1em}}
+.card-arrow,.service-mark{display:none!important}.service-rows article{grid-template-columns:32px 1fr}.header-cta:empty{display:none}

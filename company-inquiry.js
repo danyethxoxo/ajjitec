@@ -10,7 +10,7 @@
  const close = () => dialog.close();
  const load = async () => {
   if (loaded) return;
-  const response = await fetch('contact-form.html?v=modal-1');
+  const response = await fetch('contact-form.html?v=no-arrows-1');
   if (!response.ok) throw new Error('No se pudo cargar el formulario');
   dialog.innerHTML = '<button class="contact-dialog-close" type="button" aria-label="Cerrar formulario">×</button>' + await response.text();
   dialog.querySelector('.contact-dialog-close').addEventListener('click', close);
