@@ -550,3 +550,4 @@ body.public-site .header-cta:focus-visible{outline:2px solid #447fc5;outline-off
 /* Let the logo's white canvas blend into the translucent header. */
 body.public-site .site-header .brand{background:transparent!important}
 body.public-site .site-header .brand img{mix-blend-mode:multiply}
+body.public-site .site-header .brand img{mix-blend-mode:normal}
