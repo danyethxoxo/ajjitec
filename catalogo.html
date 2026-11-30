@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="styles.css?v=light-1" />
     <link rel="stylesheet" href="light-theme.css?v=light-1" />
     <link rel="stylesheet" href="public-experience.css?v=motion-1" />
-    <link rel="stylesheet" href="public-redesign.css?v=robok-6" />
+    <link rel="stylesheet" href="public-redesign.css?v=robok-7" />
   </head>
   <body class="public-site catalogo-page">
     <div class="announcement">Catálogo técnico AJJITEC <span>167 productos importados</span></div>
@@ -25,7 +25,7 @@
 </header>
     <main>
       <section class="catalog-hero shell"><p class="eyebrow">PRODUCTOS / CATÁLOGO</p><h1>Encuentra el equipo para <em>tu proceso.</em></h1><p>Explora las líneas de laboratorio, proceso y termorregulación representadas por AJJITEC en México.</p></section>
-      <section class="catalog-browser shell" aria-label="Catálogo de productos">
+      <div class="catalog-brand-band shell"><span>Del desarrollo a la producción</span><strong>IKA <small>LABORATORIO + PROCESOS</small></strong><strong>HUBER <small>TERMORREGULACIÓN</small></strong></div><section class="catalog-browser shell" aria-label="Catálogo de productos">
         <div class="catalog-toolbar">
           <label class="catalog-search"><span>BUSCAR</span><input id="catalog-search" type="search" placeholder="Nombre, categoría o aplicación…" autocomplete="off" /></label>
           <label class="catalog-select"><span>CATEGORÍA</span><select id="catalog-category"><option value="">Todas las categorías</option></select></label>
@@ -35,8 +35,11 @@
         <div class="product-grid" id="product-grid"></div>
         <p class="catalog-empty" id="catalog-empty" hidden>No encontramos productos con esos filtros.</p>
       </section>
-    </main>
-    <footer class="site-footer shell compact-footer"><div class="footer-brand"><a class="brand" href="index.html"><img src="assets/ajjitec-logo-transparent.svg" alt="AJJITEC Mexicana" /></a><p>Ingeniería para procesos que avanzan.</p></div><div class="footer-details"><p>Bruselas 10, Col. Juárez<br />Cuauhtémoc, CDMX 06600</p><p>L–V / 9:00 AM–5:30 PM<br /><a href="tel:+525555667004">(55) 5566 7004</a></p></div><div class="footer-bottom"><span>© <span id="year"></span> AJJITEC Mexicana</span><a href="https://www.ajjitec.com/assets/pdf/Aviso-de-Privacidad.pdf" target="_blank" rel="noreferrer">Privacidad</a><a href="https://www.ajjitec.com/assets/pdf/T%C3%A9rminos%20y%20Condiciones%20P%C3%A1gina%20web%20Ajj%202023.pdf" target="_blank" rel="noreferrer">Términos</a></div></footer>
+    <section class="inner-contact"><p class="module-label">INGENIERÍA Y ACOMPAÑAMIENTO</p><h2>Tu proceso merece<br>la solución correcta.</h2><a class="hero-button" href="mailto:ventas@ajjitec.com">Habla con un especialista ↗</a></section></main>
+    <footer class="public-footer">
+      <div class="footer-directory"><div><h3>Contacto</h3><p>Bruselas 10, Col. Juárez<br>Cuauhtémoc, CDMX 06600</p><a href="tel:+525555667004">(55) 5566 7004</a><a href="mailto:ventas@ajjitec.com">ventas@ajjitec.com</a></div><div><h3>Empresa</h3><a href="nosotros.html">Nosotros</a><a href="index.html#servicios">Ingeniería y servicio</a><a href="index.html#contacto">Contacto</a></div><div><h3>Soluciones</h3><a href="catalogo.html?line=IKA%20Laboratorio">IKA Laboratorio</a><a href="catalogo.html?line=IKA%20Procesos">IKA Procesos</a><a href="catalogo.html?line=Huber">Huber</a></div><div><h3>Recursos</h3><a href="catalogo.html">Catálogo de equipos</a><a href="login.html">Portal interno ↗</a><a href="index.html#inicio">Volver al inicio ↑</a></div></div><div class="footer-main"><a class="footer-logo" href="index.html#inicio"><img src="assets/ajjitec-logo.png" alt="AJJITEC Mexicana" /></a><p>Ingeniería para procesos que avanzan.</p><div class="footer-contact"><span>BRUSELAS 10, COL. JUÁREZ</span><span>CUAUHTÉMOC, CDMX 06600</span><span>L–V / 9:00–17:30</span><a href="mailto:ventas@ajjitec.com">ventas@ajjitec.com</a><a href="tel:+525555667004">(55) 5566 7004</a></div><div class="footer-social"><a href="https://www.facebook.com/profile.php?id=100070979954885" target="_blank" rel="noreferrer">Facebook ↗</a><a href="https://mx.linkedin.com/company/ajjitec" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://www.instagram.com/ajjitec/?hl=es-la" target="_blank" rel="noreferrer">Instagram ↗</a></div></div>
+      <div class="footer-bottom"><span>© <span id="year"></span> AJJITEC Mexicana</span><div><a href="nosotros.html">Nosotros</a><a href="catalogo.html">Catálogo</a><a href="https://www.ajjitec.com/assets/pdf/Aviso-de-Privacidad.pdf" target="_blank" rel="noreferrer">Privacidad</a><a href="https://www.ajjitec.com/assets/pdf/T%C3%A9rminos%20y%20Condiciones%20P%C3%A1gina%20web%20Ajj%202023.pdf" target="_blank" rel="noreferrer">Términos</a><a href="login.html">Portal interno ↗</a></div></div>
+    </footer>
     <script src="catalog-data.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="supabase-client.js"></script>
