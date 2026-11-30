@@ -4,8 +4,7 @@
  form.addEventListener('submit', (event) => {
   event.preventDefault();
   if (!form.reportValidity()) return;
-  const data = new FormData(form);
-  const body = [['Nombre','name'],['Correo','email'],['Empresa','company'],['Teléfono','phone'],['Dirección','address'],['Consulta','message']].map(([label,key]) => `${label}: ${data.get(key) || 'No indicado'}`).join('\n\n');
-  window.location.href = `mailto:ventas@ajjitec.com?subject=${encodeURIComponent('Consulta de aplicación / AJJITEC')}&body=${encodeURIComponent(body)}`;
+  const status = form.querySelector('.inquiry-status');
+  if (status) status.textContent = 'El envío de consultas estará disponible próximamente. Tus datos no se han enviado.';
  });
 })();
